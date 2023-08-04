@@ -136,3 +136,5 @@ ln -fs chrome/firefox-gnome-theme/configuration/user.js user.js
 
 7. Restart Firefox.
 
+update pls
+
